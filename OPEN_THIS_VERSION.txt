@@ -1,0 +1,9 @@
+JITARTH PORTFOLIO — FINAL VISIBILITY FIX
+
+1. Extract this ZIP.
+2. Open this folder named Jitarth_Portfolio_FINAL_VISIBLE_FIX.
+3. Double-click index.html.
+4. If Safari still shows an old page, close the old tab and open this index.html directly.
+
+This version includes a final Safari-safe visibility/stacking repair and a compact hero section.
+Keep index.html, style.css, script.js, hms.c and resume.pdf together.
